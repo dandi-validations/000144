@@ -1,0 +1,34 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-12 19:03:24,426 [    INFO] Validating 2 files
+2026-12-12 19:03:28,069 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:03:28,293 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:03:28,430 [    INFO] [1/2] sub-8675309/sub-8675309_ses-2000-01-01 00-00-00_ophys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/ophys.py:496: UserWarning: RoiResponseSeries 'Deconvolved': The second dimension of data does not match the length of rois, but instead the first does. Data is oriented incorrectly and should be transposed.
+  warnings.warn("%s '%s': The second dimension of data does not match the length of rois, "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/ophys.py:496: UserWarning: RoiResponseSeries 'Fluorescence': The second dimension of data does not match the length of rois, but instead the first does. Data is oriented incorrectly and should be transposed.
+  warnings.warn("%s '%s': The second dimension of data does not match the length of rois, "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/ophys.py:496: UserWarning: RoiResponseSeries 'Neuropil': The second dimension of data does not match the length of rois, but instead the first does. Data is oriented incorrectly and should be transposed.
+  warnings.warn("%s '%s': The second dimension of data does not match the length of rois, "
+2026-12-12 19:03:28,964 [    INFO] [2/2] sub-8675309/sub-8675309_ses-20211008T163543_ophys.nwb: 6 issues
+2026-12-12 19:03:29,232 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 11
+By severity:
+  ERROR: 9
+  INFO: 2
+By validator:
+  nwbinspector: 9
+  dandi: 2
+By standard:
+  N/A: 9
+  DANDI-LAYOUT: 2
+2026-12-12 19:03:29,232 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.03.22Z-4094.log
+2026-12-12 19:03:29,814 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.03.29Z-5164.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
